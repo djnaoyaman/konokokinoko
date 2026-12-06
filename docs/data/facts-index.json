@@ -1,0 +1,1608 @@
+[
+  {
+    "number": 1,
+    "theme": "体と一生",
+    "title": "シイタケのかさの向こうに、木の中の体がある",
+    "sources": [
+      "https://www.anbg.gov.au/fungi/what-is-fungus.html",
+      "https://www.rinya.maff.go.jp/j/tokuyou/kinoko/index.html"
+    ],
+    "ruby_count": 3,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f1"
+  },
+  {
+    "number": 2,
+    "theme": "体と一生",
+    "title": "きのこが顔を出す前から、見えないところで育っている",
+    "sources": [
+      "https://www.anbg.gov.au/fungi/mycelium.html",
+      "https://www.anbg.gov.au/fungi/what-is-fungus.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f2"
+  },
+  {
+    "number": 3,
+    "theme": "体と一生",
+    "title": "枯れ木を分解するのは、菌糸の外",
+    "sources": [
+      "https://www.anbg.gov.au/fungi/mycelium.html",
+      "https://anbg.gov.au/fungi/ecology-woodrot.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f3"
+  },
+  {
+    "number": 4,
+    "theme": "体と一生",
+    "title": "菌糸の糸は、伸びる先でつくられる",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/24523289/",
+      "https://www.anbg.gov.au/fungi/mycelium.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f4"
+  },
+  {
+    "number": 5,
+    "theme": "体と一生",
+    "title": "シイタケとヒト、シイタケと木。近いのはどちら？",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/8265589/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f5"
+  },
+  {
+    "number": 6,
+    "theme": "体と一生",
+    "title": "きのこの細胞の壁と昆虫の殻に、同じ材料がある",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/26399189/",
+      "https://pubmed.ncbi.nlm.nih.gov/15747378/"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f6"
+  },
+  {
+    "number": 7,
+    "theme": "体と一生",
+    "title": "同じ菌糸の中に、由来の違う二つの核",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/35205921/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6737286/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f7"
+  },
+  {
+    "number": 8,
+    "theme": "体と一生",
+    "title": "スエヒロタケの「相性」は、組み合わせで2万通り以上",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC12028200/"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f8"
+  },
+  {
+    "number": 9,
+    "theme": "体と一生",
+    "title": "ウシグソヒトヨタケは、柄の細胞が伸びて背が高くなる",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/24996826/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC6643254/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f9"
+  },
+  {
+    "number": 10,
+    "theme": "体と一生",
+    "title": "パン酵母と黒トリュフは、分類で同じ大きな仲間",
+    "sources": [
+      "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1182066",
+      "https://www.ncbi.nlm.nih.gov/bioproject/49017"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f10"
+  },
+  {
+    "number": 11,
+    "theme": "傘の構造",
+    "title": "傘の裏に、折り重なるひだ",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/20965062/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f11"
+  },
+  {
+    "number": 12,
+    "theme": "傘の構造",
+    "title": "傘の縁だけに届く、短いひだ",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/20965062/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f12"
+  },
+  {
+    "number": 13,
+    "theme": "傘の構造",
+    "title": "イグチの傘の下、小さな穴の奥には筒",
+    "sources": [
+      "https://anbg.gov.au/fungi/two-bolete-polypore.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f13"
+  },
+  {
+    "number": 14,
+    "theme": "傘の構造",
+    "title": "ヤマブシタケの白い毛玉は、下向きの針",
+    "sources": [
+      "https://www.pref.ishikawa.lg.jp/ringyo/kinoko/data/yamabusitake.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f14"
+  },
+  {
+    "number": 15,
+    "theme": "傘の構造",
+    "title": "森の地面に、サンゴのような枝",
+    "sources": [
+      "https://anbg.gov.au/fungi/types-coral-jelly.html"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f15"
+  },
+  {
+    "number": 16,
+    "theme": "傘の構造",
+    "title": "木にもう一枚の皮。そこも、きのこ",
+    "sources": [
+      "https://anbg.gov.au/fungi/types-stereoid-paint.html"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f16"
+  },
+  {
+    "number": 17,
+    "theme": "傘の構造",
+    "title": "古い筒の下に、新しい筒の層",
+    "sources": [
+      "https://www.fs.usda.gov/nrs/pubs/jrnl/2019/nrs_2019_smith-k_001.pdf#page=2"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f17"
+  },
+  {
+    "number": 18,
+    "theme": "傘の構造",
+    "title": "赤いかさに残った、白い包みのかけら",
+    "sources": [
+      "https://www.hokeniryo1.metro.tokyo.lg.jp/shokuhin/kinoko/beniteng.html",
+      "https://www.cpbr.gov.au/fungi/macroscopic.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f18"
+  },
+  {
+    "number": 19,
+    "theme": "傘の構造",
+    "title": "柄の指輪は、傘の裏を覆っていた膜",
+    "sources": [
+      "https://www.cpbr.gov.au/fungi/macroscopic.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f19"
+  },
+  {
+    "number": 20,
+    "theme": "傘の構造",
+    "title": "ヒトヨタケは、傘の縁から黒いしずく",
+    "sources": [
+      "https://davidmoore.org.uk/21st_century_guidebook_to_fungi_platinum/REPRINT_collection/Buller_cystidia_function1910.pdf#page=7"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f20"
+  },
+  {
+    "number": 21,
+    "theme": "傘の構造",
+    "title": "空気が乾くと、スエヒロタケのひだが巻く",
+    "sources": [
+      "https://www.nrs.fs.usda.gov/pubs/gtr/gtr_nrs79r.pdf#page=39"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f21"
+  },
+  {
+    "number": 22,
+    "theme": "傘の構造",
+    "title": "横を向いたエノキタケの柄は、また上へ",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/11541306/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f22"
+  },
+  {
+    "number": 23,
+    "theme": "胞子の旅",
+    "title": "胞子が育つ場所は、細胞の外と袋の中",
+    "sources": [
+      "https://www.anbg.gov.au/fungi/ascomycetes-basidiomycetes.html"
+    ],
+    "ruby_count": 4,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f23"
+  },
+  {
+    "number": 24,
+    "theme": "胞子の旅",
+    "title": "落ちた胞子が、ひだを版画にする",
+    "sources": [
+      "https://www.maff.go.jp/j/pr/aff/2110/spe1_01.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f24"
+  },
+  {
+    "number": 25,
+    "theme": "胞子の旅",
+    "title": "粉の模様は見える。胞子一粒は見えにくい",
+    "sources": [
+      "https://anbg.gov.au/fungi/spore-prints.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f25"
+  },
+  {
+    "number": 26,
+    "theme": "胞子の旅",
+    "title": "胞子のそばで、小さな水滴が一つになる",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/20835365/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f26"
+  },
+  {
+    "number": 27,
+    "theme": "胞子の旅",
+    "title": "ひだのあいだは、胞子が落ちていく通り道",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/20835365/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f27"
+  },
+  {
+    "number": 28,
+    "theme": "胞子の旅",
+    "title": "かさの下の空気も、じっとしているわけではない",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/26929324/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f28"
+  },
+  {
+    "number": 29,
+    "theme": "胞子の旅",
+    "title": "お皿に見えるきのこ。その内側には小さな袋",
+    "sources": [
+      "https://www.anbg.gov.au/fungi/ascomycetes-basidiomycetes.html"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f29"
+  },
+  {
+    "number": 30,
+    "theme": "胞子の旅",
+    "title": "ホコリタケの小さな穴と、雨の日のひと吹き",
+    "sources": [
+      "https://anbg.gov.au/fungi/dispersal.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f30"
+  },
+  {
+    "number": 31,
+    "theme": "胞子の旅",
+    "title": "小さな鳥の巣の『卵』には、胞子が入っている",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/24119409/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f31"
+  },
+  {
+    "number": 32,
+    "theme": "胞子の旅",
+    "title": "その『卵』には、ほどける糸がついている",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/24119409/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f32"
+  },
+  {
+    "number": 33,
+    "theme": "胞子の旅",
+    "title": "スッポンタケにハエが寄ってくるわけ",
+    "sources": [
+      "https://nh.kanagawa-museum.jp/exhibition/permanent/curator-column/episodes.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f33"
+  },
+  {
+    "number": 34,
+    "theme": "胞子の旅",
+    "title": "直径30センチほどのきのこに、7兆粒以上？",
+    "sources": [
+      "https://www.nrs.fs.usda.gov/pubs/gtr/gtr_nrs79r.pdf#page=30"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f34"
+  },
+  {
+    "number": 35,
+    "theme": "光と色",
+    "title": "ツキヨタケのひだは、光が見えないこともある",
+    "sources": [
+      "https://www.kahaku.go.jp/pickup-science/nid00001004.html",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/kinoko/index.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f35"
+  },
+  {
+    "number": 36,
+    "theme": "光と色",
+    "title": "白い小さな傘が、暗がりでは緑に光る",
+    "sources": [
+      "https://www.tokyo-park.or.jp/park/hachijo/creature/detail/0768.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f36"
+  },
+  {
+    "number": 37,
+    "theme": "光と色",
+    "title": "紀伊半島でも、朽ち木に小さな光",
+    "sources": [
+      "https://www.ugui-vc.jp/zukan/detail/106/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f37"
+  },
+  {
+    "number": 38,
+    "theme": "光と色",
+    "title": "外から当たった光ではなく、自分で出す光",
+    "sources": [
+      "https://doi.org/10.1126/sciadv.1602847"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f38"
+  },
+  {
+    "number": 39,
+    "theme": "光と色",
+    "title": "暗さが変わらなくても、光の強さは変わる",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/25802150/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f39"
+  },
+  {
+    "number": 40,
+    "theme": "光と色",
+    "title": "緑に光る模型に、より多くの虫が来た",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/25802150/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f40"
+  },
+  {
+    "number": 41,
+    "theme": "光と色",
+    "title": "空気に触れた白い断面が、青くなった",
+    "sources": [
+      "https://anbg.gov.au/fungi/two-bolete-polypore.html",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000142727.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f41"
+  },
+  {
+    "number": 42,
+    "theme": "光と色",
+    "title": "ハツタケの赤い液は、あとから青緑に変わる",
+    "sources": [
+      "https://www.ffpri.go.jp/snap/2012/9-hatsutake.html",
+      "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/fun0047.html",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000142727.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f42"
+  },
+  {
+    "number": 43,
+    "theme": "光と色",
+    "title": "ルリハツタケは、液の色が藍から緑へ",
+    "sources": [
+      "https://www.pref.kyoto.jp/kankyo/rdb/bio/db/fun0092.html",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000142727.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f43"
+  },
+  {
+    "number": 44,
+    "theme": "光と色",
+    "title": "きのこの傘に、赤いしずくが浮く",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3741570/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f44"
+  },
+  {
+    "number": 45,
+    "theme": "光と色",
+    "title": "きのこが見えなくても、木に青緑が残る",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/28781537/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-06",
+    "url": "facts.html#f45"
+  },
+  {
+    "number": 46,
+    "theme": "光と色",
+    "title": "白い裏側に、赤い線が残った",
+    "sources": [
+      "https://www.cpbr.gov.au/fungi/macroscopic.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f46"
+  },
+  {
+    "number": 47,
+    "theme": "森と菌糸",
+    "title": "マツタケの下には、生きた木の根がある",
+    "sources": [
+      "https://www.ffpri.go.jp/qa/resources/qa-resource13.html"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f47"
+  },
+  {
+    "number": 48,
+    "theme": "森と菌糸",
+    "title": "マツタケの輪は、土の下から広がる",
+    "sources": [
+      "https://www.ffpri.go.jp/labs/kanko/272-2.pdf#page=1",
+      "https://www.ffpri.go.jp/labs/kanko/272-2.pdf#page=33"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f48"
+  },
+  {
+    "number": 49,
+    "theme": "森と菌糸",
+    "title": "芝生にきのこが並ぶ、妖精の輪",
+    "sources": [
+      "https://ipm.ucanr.edu/agriculture/turfgrass/fairy-ring/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f49"
+  },
+  {
+    "number": 50,
+    "theme": "森と菌糸",
+    "title": "きのこが見えなくても、芝に輪が残る",
+    "sources": [
+      "https://ipm.ucanr.edu/agriculture/turfgrass/fairy-ring/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f50"
+  },
+  {
+    "number": 51,
+    "theme": "森と菌糸",
+    "title": "朽ちた木が白っぽくなるのは、どうして？",
+    "sources": [
+      "https://www.mlit.go.jp/common/001203394.pdf#page=16"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f51"
+  },
+  {
+    "number": 52,
+    "theme": "森と菌糸",
+    "title": "茶色い小さな角に割れる朽ち木もある",
+    "sources": [
+      "https://www.mlit.go.jp/common/001203394.pdf#page=16"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f52"
+  },
+  {
+    "number": 53,
+    "theme": "森と菌糸",
+    "title": "木の皮の下で、黒い靴ひもに似たもの",
+    "sources": [
+      "https://www.fs.usda.gov/sites/nfs/files/r06/malheur/publication/Humongus%20Fungus.pdf#page=5"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f53"
+  },
+  {
+    "number": 54,
+    "theme": "森と菌糸",
+    "title": "生きた根を弱らせ、枯れた材にも残る菌",
+    "sources": [
+      "https://www.fs.usda.gov/sites/nfs/files/r06/malheur/publication/Humongus%20Fungus.pdf#page=4"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f54"
+  },
+  {
+    "number": 55,
+    "theme": "森と菌糸",
+    "title": "ランの小さな種は、野生では菌と芽を出す",
+    "sources": [
+      "https://www.nite.go.jp/nbrc/cultures/nbrc/use/orchidmycorrhizalfungi.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f55"
+  },
+  {
+    "number": 56,
+    "theme": "森と菌糸",
+    "title": "白いギンリョウソウは、根で菌と結びつく",
+    "sources": [
+      "https://www.jstage.jst.go.jp/article/msj7abst/53/0/53_0_38/_article/-char/ja/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f56"
+  },
+  {
+    "number": 57,
+    "theme": "森と菌糸",
+    "title": "黄色いかさの根元に、緑の薄い層",
+    "sources": [
+      "https://www.anbg.gov.au/lichen/basidiolichens.html"
+    ],
+    "ruby_count": 3,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f57"
+  },
+  {
+    "number": 58,
+    "theme": "森と菌糸",
+    "title": "木の根は菌でつながる。『仕送り』はまだ仮説",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/36782032/",
+      "https://pubmed.ncbi.nlm.nih.gov/37149889/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f58"
+  },
+  {
+    "number": 59,
+    "theme": "動物との関係",
+    "title": "木を分解するヒラタケが、小さな生き物も捕らえる",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/36652525/"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f59"
+  },
+  {
+    "number": 60,
+    "theme": "動物との関係",
+    "title": "ハキリアリが運ぶ葉は、巣の中の菌の畑へ",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9019514/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f60"
+  },
+  {
+    "number": 61,
+    "theme": "動物との関係",
+    "title": "アリが菌を育て始めたのは、約6600万年前？",
+    "sources": [
+      "https://www.ars.usda.gov/research/publications/publication/?seqNo115=407625",
+      "https://www.si.edu/newsdesk/releases/ant-agriculture-began-66-million-years-ago-aftermath-asteroid-doomed-dinosaurs"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f61"
+  },
+  {
+    "number": 62,
+    "theme": "動物との関係",
+    "title": "沖縄の地面の下にも、菌を育てるシロアリがいる",
+    "sources": [
+      "https://www.nibb.ac.jp/press/2022/01/20.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f62"
+  },
+  {
+    "number": 63,
+    "theme": "動物との関係",
+    "title": "ヤマナメクジを通っても、芽を出す胞子があった",
+    "sources": [
+      "https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.8565"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f63"
+  },
+  {
+    "number": 64,
+    "theme": "動物との関係",
+    "title": "空をすべるリスが、地中のきのこの胞子を運ぶ",
+    "sources": [
+      "https://www.fs.usda.gov/pnw/pubs/journals/pnw_1997_thysell001.pdf#page=1",
+      "https://www.adfg.alaska.gov/index.cfm?adfg=northernflyingsquirrel.printerfriendly"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f64"
+  },
+  {
+    "number": 65,
+    "theme": "動物との関係",
+    "title": "絶滅したモアの食事を、二つの古いふんが伝えた",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11732427/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f65"
+  },
+  {
+    "number": 66,
+    "theme": "動物との関係",
+    "title": "アリの筋肉には菌がいた。脳の中には見つからなかった",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5703306/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f66"
+  },
+  {
+    "number": 67,
+    "theme": "動物との関係",
+    "title": "別の菌がつくりかえた姿、タケリタケ",
+    "sources": [
+      "https://www.pref.ishikawa.lg.jp/ringyo/kinoko/data/takeritake.html"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f67"
+  },
+  {
+    "number": 68,
+    "theme": "動物との関係",
+    "title": "約9900万年前のこはくに、ひだのあるきのこが残った",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC5357310/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f68"
+  },
+  {
+    "number": 69,
+    "theme": "すみかと季節",
+    "title": "地面に落ちたツバキから、小さなお椀が生えた",
+    "sources": [
+      "https://www.chiba-muse.or.jp/natural/special/yama/news/2020/20200228ciborinia.htm"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f69"
+  },
+  {
+    "number": 70,
+    "theme": "すみかと季節",
+    "title": "土から出た小さなかさ。その下に松ぼっくり",
+    "sources": [
+      "https://moiwakinoko.sakura.ne.jp/kinoko/index.php?id=1281"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f70"
+  },
+  {
+    "number": 71,
+    "theme": "すみかと季節",
+    "title": "浜辺の砂から、茶色いかさが顔を出す",
+    "sources": [
+      "https://www.yamahaku.pref.yamaguchi.lg.jp/pdf/yamaguchi_shizen/vol-85.pdf#page=19"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f71"
+  },
+  {
+    "number": 72,
+    "theme": "すみかと季節",
+    "title": "乾いた土地にも、きのこは顔を出す",
+    "sources": [
+      "https://anbg.gov.au/fungi/what-is-fungus.html#habitats"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f72"
+  },
+  {
+    "number": 73,
+    "theme": "すみかと季節",
+    "title": "冷たい川の流れの中で、ひだのあるきのこが育つ",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/20120233/",
+      "https://msafungi.org/underwater_mushroom/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f73"
+  },
+  {
+    "number": 74,
+    "theme": "すみかと季節",
+    "title": "焼けた森で、最初の春にだけ見つかった仲間",
+    "sources": [
+      "https://www.fs.usda.gov/pnw/pubs/journals/pnw_2004_pilz001.pdf#page=1"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f74"
+  },
+  {
+    "number": 75,
+    "theme": "すみかと季節",
+    "title": "秋を待たずに、春の林で出会うきのこ",
+    "sources": [
+      "https://nature-museum.city.fukui.lg.jp/asuwayama/zukan/species/r0004.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f75"
+  },
+  {
+    "number": 76,
+    "theme": "すみかと季節",
+    "title": "雪の季節にも顔を出す、野生のエノキタケ",
+    "sources": [
+      "https://www.hro.or.jp/upload/8452/1712-3.pdf#page=1",
+      "https://www.pref.ishikawa.lg.jp/ringyo/kinoko/data/enokitake.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f76"
+  },
+  {
+    "number": 77,
+    "theme": "すみかと季節",
+    "title": "雨が戻ると、枯れ枝の小さなゼリーがふくらむ",
+    "sources": [
+      "https://www.ffpri.go.jp/snap/2022/9-tamakikurage.html",
+      "https://www.chiba-muse.or.jp/NATURAL/special/ecoparkwitness/2024/20240306_01.htm"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f77"
+  },
+  {
+    "number": 78,
+    "theme": "すみかと季節",
+    "title": "ツチグリの星は、空気のしめりぐあいで開く",
+    "sources": [
+      "https://ryokka-c.jp/info/mushroom/7724/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f78"
+  },
+  {
+    "number": 79,
+    "theme": "すみかと季節",
+    "title": "枯れ枝から伸びる白い髪は、細い氷",
+    "sources": [
+      "https://bg.copernicus.org/articles/12/4261/2015/",
+      "https://www.egu.eu/news/180/fungus-shapes-hair-ice/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f79"
+  },
+  {
+    "number": 80,
+    "theme": "すみかと季節",
+    "title": "動物が土に還ったあとに現れるきのこ",
+    "sources": [
+      "https://www.chiba-muse.or.jp/NATURAL/special/yama/nl/letters/Shiimujina83.pdf#page=3"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f80"
+  },
+  {
+    "number": 81,
+    "theme": "食卓の科学",
+    "title": "白いエノキの中には、光を当てても白い品種がある",
+    "sources": [
+      "https://www.hro.or.jp/upload/8846/2110-1.pdf#page=1"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f81"
+  },
+  {
+    "number": 82,
+    "theme": "食卓の科学",
+    "title": "冬菇と香信。かさがどこまで開いたかで変わる名前",
+    "sources": [
+      "https://www.pref.shimane.lg.jp/industry/norin/ringyo/tokuyo/4_4.html",
+      "https://www.pref.kumamoto.jp/uploaded/attachment/206856.pdf#page=29"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f82"
+  },
+  {
+    "number": 83,
+    "theme": "食卓の科学",
+    "title": "干しシイタケと昆布。だしには違ううま味が重なる",
+    "sources": [
+      "https://www.maff.go.jp/j/pr/aff/2611/spe1_01.html",
+      "https://www.jstage.jst.go.jp/article/nogeikagaku1924/42/6/42_6_378/_article"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f83"
+  },
+  {
+    "number": 84,
+    "theme": "食卓の科学",
+    "title": "光を受けたきのこで、ビタミンD₂が増えた",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/18442245/",
+      "https://pubmed.ncbi.nlm.nih.gov/32280877/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f84"
+  },
+  {
+    "number": 85,
+    "theme": "食卓の科学",
+    "title": "シイタケの香りは、一つの成分だけではない",
+    "sources": [
+      "https://www.jstage.jst.go.jp/article/fstr/6/3/6_3_166/_article",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7998831/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f85"
+  },
+  {
+    "number": 86,
+    "theme": "食卓の科学",
+    "title": "桜餅にも、アニスにもたとえられたきのこの香り",
+    "sources": [
+      "https://www.jataff.or.jp/kinoko/206.htm",
+      "https://doi.org/10.1080/15572536.2003.11833201",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/kinoko/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f86"
+  },
+  {
+    "number": 87,
+    "theme": "食卓の科学",
+    "title": "図鑑に「ココナツの香り」と記されたきのこ",
+    "sources": [
+      "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/nsr_taxon.php?cat=TAB_DESCRIPTION&id=100465",
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/kinoko/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f87"
+  },
+  {
+    "number": 88,
+    "theme": "食卓の科学",
+    "title": "木の根と暮らすホンシメジを、根なしで育てた",
+    "sources": [
+      "https://www.ffpri.go.jp/qa/resources/qa-resource13.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f88"
+  },
+  {
+    "number": 89,
+    "theme": "食卓の科学",
+    "title": "原木シイタケで、電気刺激の有無を比べた",
+    "sources": [
+      "https://pplab.eec.iwate-u.ac.jp/index.php/2020/09/10/mushroom/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f89"
+  },
+  {
+    "number": 90,
+    "theme": "食卓の科学",
+    "title": "国産の白トリュフが、四つの試験地のうち二つで実った",
+    "sources": [
+      "https://www.ffpri.go.jp/press/2016/20160927-01/index.html",
+      "https://www.ffpri.go.jp/press/2023/20230209/index.html",
+      "https://www.ffpri.go.jp/press/2024/20240129/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f90"
+  },
+  {
+    "number": 91,
+    "theme": "大きさ・時間・進化",
+    "title": "直径1〜4ミリ。小さな円盤もきのこ",
+    "sources": [
+      "https://www.maff.go.jp/j/pr/aff/2110/spe1_01.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f91"
+  },
+  {
+    "number": 92,
+    "theme": "大きさ・時間・進化",
+    "title": "きのこの傘ではなく、菌が広がる約9.65平方キロ",
+    "sources": [
+      "https://research.fs.usda.gov/treesearch/20135",
+      "https://www.fs.usda.gov/sites/nfs/files/r06/malheur/publication/Humongus%20Fungus.pdf#page=4"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f92"
+  },
+  {
+    "number": 93,
+    "theme": "大きさ・時間・進化",
+    "title": "少なくとも約2,500年と推定された菌",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/30963893/",
+      "https://datadryad.org/dataset/doi:10.5061/dryad.dv03078"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f93"
+  },
+  {
+    "number": 94,
+    "theme": "大きさ・時間・進化",
+    "title": "約1億1,300万〜1億2,000万年前の傘が、石灰岩に",
+    "sources": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0178327"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f94"
+  },
+  {
+    "number": 95,
+    "theme": "大きさ・時間・進化",
+    "title": "傘の裏のひだは、別々の系統にも現れた",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC23683/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f95"
+  },
+  {
+    "number": 96,
+    "theme": "大きさ・時間・進化",
+    "title": "同じように丸くても、トリュフと遠い親類",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/33835893/",
+      "https://link.springer.com/article/10.1186/s43008-021-00066-y",
+      "https://nh.kanagawa-museum.jp/new-arrival/curator-topics/news20210701.html"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f96"
+  },
+  {
+    "number": 97,
+    "theme": "大きさ・時間・進化",
+    "title": "トリュフの学名に、小田原の入生田",
+    "sources": [
+      "https://nh.kanagawa-museum.jp/new-arrival/curator-topics/news20210420.html",
+      "https://pubmed.ncbi.nlm.nih.gov/33835893/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f97"
+  },
+  {
+    "number": 98,
+    "theme": "大きさ・時間・進化",
+    "title": "秋のきのこが現れる期間が、広がった",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/22908273/",
+      "https://www.pnas.org/content/pnas/109/36/14488.full.pdf#page=2",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3562784/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f98"
+  },
+  {
+    "number": 99,
+    "theme": "大きさ・時間・進化",
+    "title": "野外のきのこ20種を測ると、表面が空気より冷たかった",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/37130151/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10175714/pdf/pnas.202221996.pdf#page=3"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f99"
+  },
+  {
+    "number": 100,
+    "theme": "大きさ・時間・進化",
+    "title": "胞子の表面に、小さな水滴ができた",
+    "sources": [
+      "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0140407"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f100"
+  },
+  {
+    "number": 101,
+    "theme": "分類と保全",
+    "title": "顕微鏡で見ると、胞子の表面にいぼと網目",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7669817/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f101"
+  },
+  {
+    "number": 102,
+    "theme": "分類と保全",
+    "title": "乾くと変わる色も、標本と一緒に記録する",
+    "sources": [
+      "https://www.omnh.jp/sakuma/specimen.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f102"
+  },
+  {
+    "number": 103,
+    "theme": "分類と保全",
+    "title": "新しい学名には、後から照合できる標本がある",
+    "sources": [
+      "https://link.springer.com/article/10.1186/s43008-021-00066-y",
+      "https://nh.kanagawa-museum.jp/new-arrival/curator-topics/news20210701.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f103"
+  },
+  {
+    "number": 104,
+    "theme": "分類と保全",
+    "title": "菌類のDNAを比べるとき、まず見る部分がある",
+    "sources": [
+      "https://doi.org/10.1073/pnas.1117018109",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC7353689/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f104"
+  },
+  {
+    "number": 105,
+    "theme": "分類と保全",
+    "title": "同じクリ畑でも、地上と土では見つかる菌が違った",
+    "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/26391727/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f105"
+  },
+  {
+    "number": 106,
+    "theme": "分類と保全",
+    "title": "きのこに似た小さな姿。でも変形菌は菌類ではない",
+    "sources": [
+      "https://www.kahaku.go.jp/special/past/henkei/hen-tenzi2.htm",
+      "https://data.fs.usda.gov/research/pubs/iitf/ja_iitf_2005_adl001.pdf#page=6"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f106"
+  },
+  {
+    "number": 107,
+    "theme": "分類と保全",
+    "title": "菌の電気の変化は測れた。「会話」はまだ分からない",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8984380/"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f107"
+  },
+  {
+    "number": 108,
+    "theme": "分類と保全",
+    "title": "スイスの森で、摘むことと踏みつけることを分けて調べた",
+    "sources": [
+      "https://www.wsl.ch/fileadmin/user_upload/WSL/Biodiversitaet/Artenvielfalt/Pilze/Pilzreservat_La_Chaneaz/sdarticle.pdf#page=1"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f108"
+  },
+  {
+    "number": 109,
+    "theme": "分類と保全",
+    "title": "マツタケは、日本のレッドリストで準絶滅危惧",
+    "sources": [
+      "https://ikilog.biodic.go.jp/rl_rdb/a/144.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f109"
+  },
+  {
+    "number": 110,
+    "theme": "分類と保全",
+    "title": "菌類は世界に約250万種？ きのこだけの数字ではない",
+    "sources": [
+      "https://www.kew.org/sites/default/files/2023-10/State%20of%20the%20World%27s%20Plants%20and%20Fungi%202023.pdf#page=21"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f110"
+  },
+  {
+    "number": 111,
+    "theme": "観察と食の安全",
+    "title": "たまごのような姿から、レースやイカのかたちに",
+    "sources": [
+      "https://nh.kanagawa-museum.jp/exhibition/permanent/curator-column/episodes.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f111"
+  },
+  {
+    "number": 112,
+    "theme": "観察と食の安全",
+    "title": "かさの真上からは、裏のひだが見えない",
+    "sources": [
+      "https://www.city.himeji.lg.jp/atom/research/nature/photo/2020/fungi.html",
+      "https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/kodomo/kodomo_02/mushroom.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f112"
+  },
+  {
+    "number": 113,
+    "theme": "観察と食の安全",
+    "title": "ひとつ名前が分かっても、となりは別かもしれない",
+    "sources": [
+      "https://www.maff.go.jp/j/syouan/nouan/rinsanbutsu/yaseikinoko/yaseikinoko.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f113"
+  },
+  {
+    "number": 114,
+    "theme": "観察と食の安全",
+    "title": "虫がかじったあとを、安全のしるしにしない",
+    "sources": [
+      "https://www.maff.go.jp/j/pr/aff/2110/spe1_04.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f114"
+  },
+  {
+    "number": 115,
+    "theme": "観察と食の安全",
+    "title": "白いきのこにも、命にかかわる毒がある",
+    "sources": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000142727.html",
+      "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_039/"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f115"
+  },
+  {
+    "number": 116,
+    "theme": "観察と食の安全",
+    "title": "昔の図鑑に「食用」と書いてあっても",
+    "sources": [
+      "https://www.maff.go.jp/j/syouan/nouan/rinsanbutsu/sugihira_take.html"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f116"
+  },
+  {
+    "number": 117,
+    "theme": "観察と食の安全",
+    "title": "何ともないからといって、待ってはいけない",
+    "sources": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000142727.html",
+      "https://www.j-poison-ic.jp/general-public/prevent-poisoning-accidents/why-it-happens/mushroom/"
+    ],
+    "ruby_count": 2,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f117"
+  },
+  {
+    "number": 118,
+    "theme": "観察と食の安全",
+    "title": "ヒトヨタケとお酒で、具合が悪くなることがある",
+    "sources": [
+      "https://www.fda.gov/files/food/published/Bad-Bug-Book-2nd-Edition-%28PDF%29.pdf#page=223"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f118"
+  },
+  {
+    "number": 119,
+    "theme": "観察と食の安全",
+    "title": "台所の工夫で、毒きのこは安全にできない",
+    "sources": [
+      "https://www.pref.hokkaido.lg.jp/hf/kse/sho/kiso/kinoko15.html",
+      "https://www.maff.go.jp/j/syouan/nouan/rinsanbutsu/yaseikinoko/yaseikinoko.html"
+    ],
+    "ruby_count": 1,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f119"
+  },
+  {
+    "number": 120,
+    "theme": "観察と食の安全",
+    "title": "「カノカ」と聞いても、きのこが一種とは限らない",
+    "sources": [
+      "https://www.maff.go.jp/j/syouan/nouan/rinsanbutsu/sugihira_take.html"
+    ],
+    "ruby_count": 0,
+    "editorial_review": "出典照合・推敲3回・校正3回",
+    "fact_checked": true,
+    "reviewed_on": "2026-12-04",
+    "url": "facts.html#f120"
+  }
+]
