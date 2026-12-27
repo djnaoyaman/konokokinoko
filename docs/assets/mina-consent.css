@@ -1,0 +1,23 @@
+footer [data-mina-consent]:empty { display: none; }
+footer [data-mina-consent]:not(:empty) {
+  display: block;
+  flex-basis: 100%;
+  font: 14px/1.8 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+footer [data-mina-consent] button {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: 6px 12px;
+  margin: 4px 6px 4px 0;
+  min-height: 44px;
+  cursor: pointer;
+}
+footer [data-mina-consent] button:hover { text-decoration: underline; }
+footer [data-mina-consent] button:disabled { cursor: default; opacity: .65; }
+footer [data-mina-consent] button:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+footer .mina-details:not([hidden]) { display: block; max-width: 40em; }
+@media print { footer [data-mina-consent] { display: none !important; } }
