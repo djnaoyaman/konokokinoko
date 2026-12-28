@@ -9,7 +9,10 @@ plan=json.loads((Path(os.environ['RUNNER_TEMP'])/'mina-risk.json').read_text())
 root=Path(cfg['public_root']).resolve()
 prefix=cfg['site_url']
 site=urlsplit(prefix)
+redirect='https://konokokinoko.mossyelf3.chatgpt.site/japan'
 def serve(route):
+    if route.request.url==redirect and route.request.is_navigation_request():
+        return route.fulfill(content_type='text/html',body='<title>Expected external redirect</title>')
     u=urlsplit(route.request.url)
     if u.netloc!=site.netloc or not u.path.startswith(site.path):
         return route.abort()
@@ -56,6 +59,12 @@ with sync_playwright() as pw:
             url=prefix+quote(p.removesuffix('index.html') if Path(p).name=='index.html' else p)
             response=page.goto(url,wait_until='load',timeout=20000)
             assert response and response.ok,(p,response)
+            if p in {'japan.html','japan/index.html'}:
+                from risk import Page
+                source=Page((root/p).read_text())
+                assert source.canon==[redirect] and redirect in source.refs
+                page.wait_for_url(redirect,timeout=6000)
+                assert page.title()=='Expected external redirect'
             if p=='index.html':controls(page)
             assert page.title().strip() and page.locator('body').count(),p
             if p=='index.html' or p in cfg['samples']:
